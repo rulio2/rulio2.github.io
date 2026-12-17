@@ -1,0 +1,1031 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全校的精盆_精盆知识科普_校园文化观察</title>
+<meta name="description" content="全校的精盆主题观察站，汇集精盆文化渊源、校园生活故事、器物工艺与实用选购建议，呈现真实可信的校园器物管理经验与方法。">
+<meta name="keywords" content="全校的精盆,精盆,校园文化,器物科普,精盆知识">
+<meta name="author" content="全校的精盆观察站">
+<meta property="og:title" content="全校的精盆_精盆知识科普_校园文化观察">
+<meta property="og:description" content="以全校的精盆为主题的校园器物文化观察站，记录精盆相关的历史、工艺、日常使用与维护方法。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.edu/quanxiaodejingpen">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#14514e;
+  --brand-light:#e6f2f1;
+  --accent:#d9822b;
+  --accent-light:#fdf1e3;
+  --ink:#1c2b2b;
+  --ink-soft:#4a5a5a;
+  --line:#d7e2e1;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(20,81,78,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(92%,var(--max));margin-inline:auto;}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:120;transition:width .1s linear;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand-dark);}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#2fa39c);display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:40px;cursor:pointer;color:var(--brand-dark);font-size:1.2rem;
+}
+.site-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;}
+.site-nav a{
+  display:inline-block;padding:.45rem .75rem;border-radius:9px;font-size:.95rem;font-weight:600;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a.active{background:var(--brand-light);color:var(--brand-dark);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(47,163,156,.20),transparent 60%),
+    radial-gradient(700px 380px at 100% 10%,rgba(217,130,43,.18),transparent 60%),
+    linear-gradient(160deg,#f2fbfa 0%,#ffffff 55%,#fdf6ee 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.6rem 0 3.2rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-light);color:#96501a;border:1px solid #f0d3b1;
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.6px;
+}
+h1{font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.25;margin:.9rem 0 .9rem;letter-spacing:.5px;}
+h1 .hl{color:var(--brand);position:relative;white-space:nowrap;}
+h1 .hl::after{content:"";position:absolute;left:0;right:0;bottom:.08em;height:.28em;background:rgba(217,130,43,.28);border-radius:4px;z-index:-1;}
+.lead{font-size:1.06rem;color:var(--ink-soft);max-width:56ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.68rem 1.25rem;border-radius:11px;font-weight:700;font-size:.95rem;border:1px solid transparent;
+  cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,107,.28);}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand);}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px);color:var(--brand-dark);}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.2rem;border-top:1px dashed var(--line);}
+.hero-stats div span{display:block;font-size:1.5rem;font-weight:800;color:var(--brand-dark);line-height:1.2;}
+.hero-stats div small{color:var(--ink-soft);font-size:.82rem;}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:20px;box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{margin-top:.7rem;font-size:.84rem;color:var(--ink-soft);text-align:center;}
+.hero-badge{
+  position:absolute;left:-10px;bottom:26px;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.55rem .9rem;box-shadow:var(--shadow);font-size:.83rem;font-weight:700;color:var(--brand-dark);
+}
+
+/* Sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-tag{color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:1.5px;text-transform:uppercase;}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.4rem 0 .7rem;line-height:1.3;}
+h3{font-size:1.12rem;margin:1.2rem 0 .5rem;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.alt{background:linear-gradient(180deg,#ffffff,#f2f8f7);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:0 2px 10px rgba(20,81,78,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d6d4;}
+.card h3{margin-top:0;}
+.card p{color:var(--ink-soft);font-size:.95rem;margin:.4rem 0 0;}
+.icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.25rem;margin-bottom:.8rem;
+}
+.icon.accent{background:var(--accent-light);color:#a15a17;}
+
+/* Fig rows */
+.figure-row{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;}
+.figure-row img{border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow);aspect-ratio:16/10;object-fit:cover;width:100%;}
+.figure-row.rev .fig-text{order:2;}
+.figure-row.rev .fig-img{order:1;}
+
+/* Article list with filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem;}
+.search-box{flex:1 1 240px;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:11px;padding:.35rem .75rem;}
+.search-box input{border:none;outline:none;flex:1;font-size:.95rem;background:transparent;color:var(--ink);padding:.35rem 0;font-family:inherit;}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.35rem .9rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:all .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.article-card{display:flex;flex-direction:column;overflow:hidden;padding:0;}
+.article-card img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.article-body{padding:1.15rem 1.25rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.meta{font-size:.8rem;color:var(--ink-soft);display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;}
+.tag{background:var(--brand-light);color:var(--brand-dark);border-radius:6px;padding:.1rem .5rem;font-size:.75rem;font-weight:700;}
+.actions{display:flex;gap:.5rem;margin-top:auto;padding-top:1rem;border-top:1px dashed var(--line);align-items:center;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.32rem .7rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .2s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act.liked{background:#fdeaea;border-color:#e79a9a;color:#b02a2a;}
+.act.saved{background:var(--accent-light);border-color:#e9bd8b;color:#8f4f12;}
+.empty-note{display:none;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;}
+
+/* Timeline */
+.timeline{position:relative;margin-top:1rem;padding-left:1.6rem;border-left:2px solid var(--line);}
+.tl-item{position:relative;padding-bottom:1.6rem;}
+.tl-item::before{content:"";position:absolute;left:-1.68rem;top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 3px var(--brand-light);}
+.tl-item h3{margin:0 0 .3rem;font-size:1.05rem;}
+.tl-item p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+.tl-year{font-size:.82rem;font-weight:800;color:var(--accent);letter-spacing:.5px;}
+
+/* FAQ */
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.95rem 1.15rem;margin-bottom:.7rem;transition:box-shadow .2s;}
+details[open]{box-shadow:var(--shadow);border-color:#b9d6d4;}
+summary{cursor:pointer;font-weight:700;color:var(--brand-dark);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";font-size:1.25rem;color:var(--accent);transition:transform .2s;font-weight:900;}
+details[open] summary::after{transform:rotate(45deg);}
+details p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.95rem;}
+
+/* Subscribe / forms */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand-dark),#2a8f88);
+  color:#fff;border-radius:20px;padding:2.4rem;display:grid;grid-template-columns:1fr auto;gap:1.6rem;align-items:center;
+}
+.subscribe h2{color:#fff;margin:.2rem 0 .5rem;}
+.subscribe p{color:#d5ecea;margin:0;font-size:.95rem;}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.sub-form input{
+  padding:.7rem 1rem;border-radius:11px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.95rem;min-width:220px;font-family:inherit;
+}
+.sub-form input::placeholder{color:#c6e3e1;}
+.sub-form input:focus{background:rgba(255,255,255,.22);}
+.sub-form button{background:var(--accent);color:#3b2003;border:none;border-radius:11px;padding:.7rem 1.3rem;font-weight:800;cursor:pointer;transition:transform .18s,background .18s;font-family:inherit;}
+.sub-form button:hover{transform:translateY(-2px);background:#e8973d;}
+.form-msg{margin-top:.7rem;font-size:.86rem;color:#ffe6cb;min-height:1.2em;grid-column:1/-1;}
+
+/* Copy/share toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,24px);
+  background:var(--ink);color:#fff;padding:.7rem 1.15rem;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,111,107,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:110;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-dark);}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(16,36,35,.55);display:grid;place-items:center;padding:1.2rem;
+  opacity:0;pointer-events:none;transition:opacity .25s;z-index:150;
+}
+.modal.show{opacity:1;pointer-events:auto;}
+.modal-box{
+  background:#fff;border-radius:16px;padding:1.6rem;max-width:520px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;transform:translateY(12px);transition:transform .25s;
+}
+.modal.show .modal-box{transform:translateY(0);}
+.modal-box h3{margin-top:0;}
+.modal-close{border:none;background:var(--brand-light);color:var(--brand-dark);border-radius:9px;padding:.4rem .8rem;cursor:pointer;font-weight:700;font-family:inherit;}
+.modal-field{margin-bottom:.9rem;}
+.modal-field label{display:block;font-size:.86rem;font-weight:700;color:var(--ink-soft);margin-bottom:.3rem;}
+.modal-field input,.modal-field textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.95rem;font-family:inherit;color:var(--ink);
+}
+.modal-field textarea{min-height:96px;resize:vertical;}
+
+/* Footer */
+footer{background:#12302e;color:#c9dedc;padding:3rem 0 1.6rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+footer ul{list-style:none;margin:0;padding:0;}
+footer li{margin-bottom:.45rem;font-size:.9rem;}
+footer a{color:#c9dedc;}
+footer a:hover{color:var(--accent);}
+.foot-about p{font-size:.9rem;color:#a9c4c2;max-width:38ch;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa9a7;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 2.4rem;}
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .subscribe{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem .9rem 1rem;
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:.2rem;}
+  .site-nav a{display:block;padding:.7rem .8rem;}
+  .header-inner{position:relative;}
+  .g3,.g2,.g4{grid-template-columns:1fr;}
+  .figure-row{grid-template-columns:1fr;}
+  .figure-row.rev .fig-text{order:1;}
+  .figure-row.rev .fig-img{order:2;}
+  .hero-stats{gap:1.1rem;}
+  section{padding:2.4rem 0;}
+  .subscribe{padding:1.6rem;}
+  .sub-form input{min-width:100%;}
+  .sub-form button{width:100%;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-badge{left:8px;bottom:14px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="全校的精盆 首页">
+      <span class="logo-mark" aria-hidden="true">精</span>
+      <span>全校的精盆</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="siteNav">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#origin">文化溯源</a></li>
+        <li><a href="#craft">工艺与形制</a></li>
+        <li><a href="#campus">校园日常</a></li>
+        <li><a href="#stories">观察笔记</a></li>
+        <li><a href="#timeline">发展年表</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">校园器物文化观察站 · 2026</span>
+        <h1 id="heroTitle">全校的精盆，<span class="hl">一校一器</span>的日常学问</h1>
+        <p class="lead">从食堂后厨到宿舍阳台，从实训工坊到教学楼走廊，全校的精盆并不是一件孤立的器物，而是一套被反复使用、清洁、归位与讲述的生活秩序。本页以「全校的精盆」为线索，梳理它的文化来源、制作工艺、校园日常与维护常识，帮助读者理解这一器物为何值得被认真对待。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">阅读观察笔记</a>
+          <a class="btn btn-ghost" href="#campus">查看校园日常</a>
+        </div>
+        <div class="hero-stats">
+          <div><span id="statA">36</span><small>篇校园器物记录</small></div>
+          <div><span>9</span><small>类常见精盆形制</small></div>
+          <div><span>12</span><small>所参与学校示例</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1584589167171-541ce45f1eea?auto=format&fit=crop&w=1200&q=70" alt="校园实训室内整齐摆放的精盆与清洁工具，展示全校的精盆日常管理场景" loading="lazy" width="1200" height="900">
+        <figcaption>实训室中按编号归位的精盆与配套清洁用具</figcaption>
+        <div class="hero-badge" aria-hidden="true">全校的精盆 · 日常秩序</div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Origin -->
+  <section id="origin" aria-labelledby="originTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Origin</span>
+        <h2 id="originTitle">文化溯源：精盆为何会成为校园里的公共记忆</h2>
+        <p>器物从来不是凭空出现的。全校的精盆在校园中反复被提起，背后既有实用需求的推动，也有集体生活的沉淀。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">◈</div>
+          <h3>从实用到秩序</h3>
+          <p>最早的校园精盆服务于集体清洁与物资分装。当同一批器物被多间教室、多个班级共享，编号、归位与交接便自然成为规则，秩序感由此形成。</p>
+        </article>
+        <article class="card">
+          <div class="icon accent" aria-hidden="true">◇</div>
+          <h3>被讲述的器物</h3>
+          <p>毕业季的交接仪式、实训课的开工检查、开学第一天的清点，都让精盆成为可以讲述的对象。全校的精盆因此承载了远超器物本身的情感价值。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◦</div>
+          <h3>持续更新的传统</h3>
+          <p>新材料的引入、可回收材质的普及、清洁流程的标准化，让这一传统不断迭代。它既保留了旧记忆，也回应着新的校园管理需求。</p>
+        </article>
+      </div>
+
+      <div class="figure-row" style="margin-top:2.4rem;">
+        <div class="fig-text">
+          <h3>一件器物，三种角色</h3>
+          <p>在校园语境里，全校的精盆同时扮演三个角色：它是被使用的工具，承担清洁、分装与收纳的实际任务；它是被管理的资产，需要登记、编号、定期检查；它还是被记住的符号，出现在新生入学介绍、社团展示与毕业纪念的讲述中。</p>
+          <p>把这三个角色放在一起看，才能理解为什么关于它的讨论常常超出器物本身。使用者关心好不好用，管理者关心够不够整齐，讲述者关心有没有意义——而这三者并不冲突，它们共同构成了器物文化完整的样貌。</p>
+        </div>
+        <div class="fig-img">
+          <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1000&q=70" alt="学生在校园公共区域使用精盆进行清洁作业的场景，体现全校的精盆的实际用途" loading="lazy" width="1000" height="625">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section id="craft" class="alt" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Craft</span>
+        <h2 id="craftTitle">工艺与形制：精盆的九类常见样式解析</h2>
+        <p>不同材质的精盆在使用手感、耐用度与清洁便利性上各有差别。以下分类基于校园实际使用场景整理，便于按需选择。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon accent" aria-hidden="true">①</div>
+          <h3>深口搪瓷盆</h3>
+          <p>釉面光滑、易冲洗，适合盛放需要反复清洗的物品。缺点是边缘釉层容易磕碰，搬运时需轻拿轻放。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">②</div>
+          <h3>加厚不锈钢盆</h3>
+          <p>耐冲击、耐高温，实训与后厨场景中最为常见。加厚底设计可减少变形，适合高频次使用。</p>
+        </article>
+        <article class="card">
+          <div class="icon accent" aria-hidden="true">③</div>
+          <h3>食品级塑料盆</h3>
+          <p>重量轻、色彩易区分，便于按用途分色管理。选择时关注料壁厚度与边缘圆滑度，避免薄壁产品。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">④</div>
+          <h3>折叠式软盆</h3>
+          <p>收纳后体积大幅缩小，适合宿舍与阳台等空间有限的场所。展开后需检查折痕处是否完整。</p>
+        </article>
+        <article class="card">
+          <div class="icon accent" aria-hidden="true">⑤</div>
+          <h3>带滤网分隔盆</h3>
+          <p>盆内嵌可拆滤网，便于分类沥水。清洗时可将滤网单独取出，减少残留物的附着。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⑥</div>
+          <h3>浅口长条盆</h3>
+          <p>适合放置工具与耗材，取用顺手。浅口设计利于通风干燥，减少潮湿积存。</p>
+        </article>
+        <article class="card">
+          <div class="icon accent" aria-hidden="true">⑦</div>
+          <h3>带刻度计量盆</h3>
+          <p>盆壁印有容量刻度，适合需要配比液体的场景。刻度清晰度与耐刮擦性是两个关键指标。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⑧</div>
+          <h3>双层隔渣盆</h3>
+          <p>上层沥水、下层接液，减少倾倒次数。适合需要固液分离的场合，清洗时需拆开分别整理。</p>
+        </article>
+        <article class="card">
+          <div class="icon accent" aria-hidden="true">⑨</div>
+          <h3>带提手搬运盆</h3>
+          <p>两侧加装提手，便于多人协作搬运。提手连接处的牢固度是挑选时最该确认的细节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Campus -->
+  <section id="campus" aria-labelledby="campusTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Campus</span>
+        <h2 id="campusTitle">校园日常：精盆如何融入一天的学习生活</h2>
+        <p>从清晨的第一次清点到傍晚的归位检查，全校的精盆在校园节奏中承担着稳定而具体的功能。</p>
+      </div>
+
+      <div class="figure-row">
+        <div class="fig-img">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=70" alt="教学楼走廊中整齐排列的清洁用具与精盆，记录全校的精盆在校园中的规范摆放" loading="lazy" width="1000" height="625">
+        </div>
+        <div class="fig-text">
+          <h3>清晨：清点与交接</h3>
+          <p>每天早上，值日同学会对照登记表逐项清点精盆的数量与状态。这一步看似简单，却是整日使用秩序的基础。发现缺口或破损时，记录会被及时提交，由管理员统一处理，避免使用过程中临时寻找替代品。</p>
+          <p>清点动作本身也是一种提醒：器物属于集体，使用者对它负有责任。全校的精盆正是在这样的每日重复中，把抽象的集体意识变成了可以看见、可以执行的日常动作。</p>
+        </div>
+      </div>
+
+      <div class="figure-row rev" style="margin-top:2.2rem;">
+        <div class="fig-text">
+          <h3>午后：分类与清洁</h3>
+          <p>午间使用高峰过后，分类清洁成为重点。按材质与用途分开处理，可以减少交叉污染，也能延长器物寿命。清洗后的精盆需要倒置沥干，放置在通风处，避免盆底积水形成异味。</p>
+          <p>不少学校在清洁区贴出了简明流程图示，用图示代替口头提醒。图示内容通常包括冲洗顺序、晾置方向与归位位置，让新加入的成员也能快速上手。</p>
+        </div>
+        <div class="fig-img">
+          <img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=1000&q=70" alt="公共清洁区中正在进行分类清洗的精盆，展示全校的精盆清洁维护流程" loading="lazy" width="1000" height="625">
+        </div>
+      </div>
+
+      <div class="grid g4" style="margin-top:2.4rem;">
+        <div class="card">
+          <h3>编号管理</h3>
+          <p>按区域与类别编号，减少错拿错放。编号磨损后及时补贴，保持可辨识。</p>
+        </div>
+        <div class="card">
+          <h3>定位放置</h3>
+          <p>固定位置放置，取用后归位。位置标识清晰，避免堆叠挤压变形。</p>
+        </div>
+        <div class="card">
+          <h3>定期检查</h3>
+          <p>每月检查边缘完整性与变形情况，及时更换影响使用安全的物件。</p>
+        </div>
+        <div class="card">
+          <h3>跨班共享</h3>
+          <p>共享场景下建议形成简要使用约定，明确清洁责任与归还时间。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories with filters -->
+  <section id="stories" class="alt" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Notes</span>
+        <h2 id="storiesTitle">观察笔记：关于全校的精盆的六则记录</h2>
+        <p>可按类别筛选，或在搜索框输入关键词快速定位。点击卡片下方按钮可标记点赞与收藏。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索观察笔记</label>
+          <input id="searchInput" type="search" placeholder="搜索：清洁、宿舍、实训、交接……" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="笔记分类筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="清洁" type="button">清洁</button>
+          <button class="chip" data-filter="宿舍" type="button">宿舍</button>
+          <button class="chip" data-filter="实训" type="button">实训</button>
+          <button class="chip" data-filter="交接" type="button">交接</button>
+        </div>
+      </div>
+
+      <div class="grid g2" id="noteGrid">
+
+        <article class="card article-card" data-cat="清洁" data-title="清洁流程的三次修订">
+          <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=800&q=70" alt="清洁区域中摆放的精盆与清洁剂，对应全校的精盆清洁流程修订记录" loading="lazy" width="800" height="450">
+          <div class="article-body">
+            <div class="meta"><span class="tag">清洁</span><span>2026年11月</span></div>
+            <h3>清洁流程的三次修订</h3>
+            <p>从最初的口头交代，到图示化的操作表单，再到如今的扫码查看流程，清洁环节共经历三次修订。每次修订都围绕同一个目标：让新成员在最短时间内掌握要点，减少因理解偏差造成的返工。修订后的流程特别强调了晾置方向与归位位置两个易忽略的细节。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="18">♡ <span class="num">18</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="宿舍" data-title="阳台上的折叠收纳实验">
+          <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=70" alt="宿舍阳台空间中的折叠收纳布置，展示全校的精盆在有限空间内的收纳方式" loading="lazy" width="800" height="450">
+          <div class="article-body">
+            <div class="meta"><span class="tag">宿舍</span><span>2026年10月</span></div>
+            <h3>阳台上的折叠收纳实验</h3>
+            <p>空间有限的宿舍更适合折叠式与浅口长条盆的组合。经过一个学期的对比，折叠盆在收纳时优势明显，而浅口盆在日常取用频率上更胜一筹。两者搭配使用，既解决了存放问题，也照顾了使用便利性，成为不少宿舍的固定配置。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="12">♡ <span class="num">12</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="实训" data-title="实训工坊的加厚不锈钢方案">
+          <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=800&q=70" alt="实训工坊中使用加厚不锈钢精盆盛放工具的场景，对应全校的精盆在实训中的应用" loading="lazy" width="800" height="450">
+          <div class="article-body">
+            <div class="meta"><span class="tag">实训</span><span>2026年9月</span></div>
+            <h3>实训工坊的加厚不锈钢方案</h3>
+            <p>实训场景对耐冲击与耐高温的要求更高，加厚不锈钢盆因此成为主力。使用半年后回访发现，底部加厚设计的盆体几乎没有变形，而普通厚度的盆在边缘处已出现轻微卷曲。结论很直接：高频使用场景下，厚度比价格更值得优先考虑。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="24">♡ <span class="num">24</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="交接" data-title="毕业季的器物交接仪式">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=70" alt="毕业季学生交接精盆与登记记录的场景，体现全校的精盆的传承意义" loading="lazy" width="800" height="450">
+          <div class="article-body">
+            <div class="meta"><span class="tag">交接</span><span>2026年6月</span></div>
+            <h3>毕业季的器物交接仪式</h3>
+            <p>每年毕业季，即将离校的同学会把使用记录完整移交给学弟学妹。交接内容包括状态清单、使用心得与几处小修补建议。仪式不复杂，却让器物有了延续感。很多参与者在多年后仍记得自己交接时说过的那句叮嘱。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="31">♡ <span class="num">31</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="清洁" data-title="分色管理如何减少混用">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=70" alt="不同颜色精盆分类摆放的现场，说明全校的精盆分色管理的实际效果" loading="lazy" width="800" height="450">
+          <div class="article-body">
+            <div class="meta"><span class="tag">清洁</span><span>2026年5月</span></div>
+            <h3>分色管理如何减少混用</h3>
+            <p>用颜色区分用途是最直观的管理方式。蓝、绿、黄三色分别对应不同清洁区域，使用者无需反复确认文字标识即可判断。实践显示，分色管理上线后，混用情况明显下降，清洁区的整理时间也同步缩短。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="15">♡ <span class="num">15</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="宿舍" data-title="晾置方向的小细节">
+          <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=800&q=70" alt="通风处倒置晾干的精盆，展示全校的精盆日常维护中的晾置细节" loading="lazy" width="800" height="450">
+          <div class="article-body">
+            <div class="meta"><span class="tag">宿舍</span><span>2026年4月</span></div>
+            <h3>晾置方向的小细节</h3>
+            <p>倒置晾干看似常识，但盆体的放置角度同样影响干燥速度。略微倾斜放置可让残留水沿边流出，比完全平放更快干燥。这个细节被写进了宿舍区的提示卡，使用者的反馈相当正面。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="9">♡ <span class="num">9</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的记录，请尝试其他关键词或切换分类。</p>
+
+      <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.8rem;">
+        <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn" type="button">分享给同学</button>
+        <button class="btn btn-primary" id="submitBtn" type="button">投稿一则记录</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Timeline</span>
+        <h2 id="timelineTitle">发展年表：精盆在校内的演进轨迹</h2>
+        <p>从零散使用到体系管理，这条时间线记录了全校的精盆在校园中逐步规范的过程。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-year">2018</span>
+          <h3>零散使用阶段</h3>
+          <p>各班级自行购置，规格不一，清洗与存放多依赖个人习惯，缺少统一登记。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-year">2020</span>
+          <h3>统一编号的提出</h3>
+          <p>公共区域开始试行编号管理，器物初次拥有可追溯的登记记录，错拿情况减少。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-year">2022</span>
+          <h3>材质与形制优化</h3>
+          <p>高频使用区域更换加厚不锈钢材质，低空间区域引入折叠款，使用反馈明显改善。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-year">2024</span>
+          <h3>清洁流程图示化</h3>
+          <p>清洁区张贴操作图示，配合每周检查，清洗与晾置环节的规范程度显著提高。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-year">2026</span>
+          <h3>记录与讲述并行</h3>
+          <p>交接仪式与观察笔记逐渐常态化，器物管理不再只是事务性工作，也成为校园文化的一部分。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>点击问题可展开查看说明，内容依据校园实际使用经验整理。</p>
+      </div>
+
+      <details open>
+        <summary>精盆如何选择合适的尺寸与深度？</summary>
+        <p>先明确主要用途：用于盛放较大物件时选择深口款，用于工具取用与晾置时选择浅口长条款。深度并非越深越好，过深会增加取放难度，也会延长干燥时间。建议按实际物品尺寸测量后再确定规格。</p>
+      </details>
+      <details>
+        <summary>不同材质的精盆清洁方式有区别吗？</summary>
+        <p>有区别。搪瓷盆应避免使用硬质刷具，防止釉面刮花；不锈钢盆可用中性清洁剂配合软布擦洗；塑料盆不宜长时间接触高温液体，也不建议使用强溶剂。清洁后统一倒置晾干，是适用各类材质的通用做法。</p>
+      </details>
+      <details>
+        <summary>共享使用情况下如何避免混用？</summary>
+        <p>最有效的方式是分色或分区。用颜色区分用途，或用区域标识明确归属，可显著降低混用概率。配合简明的使用约定与定期的归位检查，管理成本并不高，效果却相当稳定。</p>
+      </details>
+      <details>
+        <summary>精盆出现轻微变形还能继续使用吗？</summary>
+        <p>需要看变形程度。边缘轻微卷曲且不影响盛放与搬动的，可以继续使用并观察；若底部明显凹凸、提手连接松动或釉层大面积剥落，则建议更换，避免在使用过程中出现倾倒或划伤风险。</p>
+      </details>
+      <details>
+        <summary>为什么强调晾置方向与通风？</summary>
+        <p>盆底积水是异味的常见来源。倒置并略微倾斜放置，可以让残留水分沿边缘排出，缩短干燥时间。放置在通风处比密闭角落更有效果，尤其在潮湿季节，这一点会影响整体清洁体验。</p>
+      </details>
+      <details>
+        <summary>精盆管理是否真的值得单独记录？</summary>
+        <p>值得。记录让使用状态可追溯，也让经验得以传承。哪些做法效果好在记录中被保留，哪些做法造成返工在记录中被标注，后来者因此不必重复试错。全校的精盆之所以能被持续讲述，正是因为它被记录下来了。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <span class="section-tag" style="color:#ffd9a8;">Subscribe</span>
+          <h2 id="subTitle">订阅校园器物观察</h2>
+          <p>每月一封邮件，汇总关于全校的精盆的新记录、新做法与使用建议。简洁、不打扰。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="请输入你的邮箱地址" autocomplete="email" required>
+          <button type="submit">立即订阅</button>
+          <div class="form-msg" id="subMsg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <h4>全校的精盆</h4>
+        <p>一个以校园器物为线索的观察与记录站点，关注精盆的文化来源、工艺形制与日常维护，倡导有序、可持续的集体使用方式。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#origin">文化溯源</a></li>
+          <li><a href="#craft">工艺与形制</a></li>
+          <li><a href="#campus">校园日常</a></li>
+          <li><a href="#stories">观察笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资料</h4>
+        <ul>
+          <li><a href="#timeline">发展年表</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#stories" data-open-submit>投稿记录</a></li>
+          <li><a href="#stories">分享页面</a></li>
+          <li><a href="#faq">提出疑问</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 全校的精盆观察站 · 内容以校园使用经验为基础整理</span>
+      <span>本页内容为器物文化参考，具体使用请以所在学校规定为准。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+  <div class="modal-box">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;">
+      <h3 id="modalTitle">投稿一则精盆记录</h3>
+      <button class="modal-close" id="modalClose" type="button">关闭</button>
+    </div>
+    <p style="color:var(--ink-soft);font-size:.92rem;margin-top:0;">写下你在校园中观察到的精盆使用细节，我们会整理后收录进观察笔记。</p>
+    <form id="submitForm" novalidate>
+      <div class="modal-field">
+        <label for="fTitle">标题</label>
+        <input id="fTitle" type="text" placeholder="例如：实训室精盆归位的两张照片" required>
+      </div>
+      <div class="modal-field">
+        <label for="fCat">类别</label>
+        <input id="fCat" type="text" placeholder="清洁 / 宿舍 / 实训 / 交接" value="清洁">
+      </div>
+      <div class="modal-field">
+        <label for="fBody">内容</label>
+        <textarea id="fBody" placeholder="描述你观察到的做法、效果或建议……" required></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">提交记录</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.edu/quanxiaodejingpen#website",
+      "url": "https://example.edu/quanxiaodejingpen",
+      "name": "全校的精盆",
+      "description": "以全校的精盆为主题的校园器物文化观察站，记录精盆的文化溯源、工艺形制、校园日常与维护经验。",
+      "inLanguage": "zh-CN",
+      "publisher": {"@id": "https://example.edu/#org"}
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.edu/#org",
+      "name": "全校的精盆观察站",
+      "url": "https://example.edu/",
+      "description": "关注校园器物文化与实践经验整理的组织。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "精盆如何选择合适的尺寸与深度？",
+          "acceptedAnswer": {"@type": "Answer", "text": "先明确主要用途：用于盛放较大物件时选择深口款，用于工具取用与晾置时选择浅口长条款。深度并非越深越好，建议按实际物品尺寸测量后再确定规格。"}
+        },
+        {
+          "@type": "Question",
+          "name": "不同材质的精盆清洁方式有区别吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "有区别。搪瓷盆应避免硬质刷具，不锈钢盆可用中性清洁剂配合软布擦洗，塑料盆不宜长时间接触高温液体。清洁后统一倒置晾干。"}
+        },
+        {
+          "@type": "Question",
+          "name": "共享使用情况下如何避免混用？",
+          "acceptedAnswer": {"@type": "Answer", "text": "最有效的方式是分色或分区，用颜色区分用途，或用区域标识明确归属，配合使用约定与定期归位检查。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 进度条 */
+  var progress = document.getElementById('progress');
+  function updateProgress(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var pct = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    progress.style.width = pct + '%';
+    var toTop = document.getElementById('toTop');
+    if(h.scrollTop > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+    /* 导航高亮 */
+    var links = document.querySelectorAll('.site-nav a');
+    var cur = '';
+    document.querySelectorAll('main section[id]').forEach(function(sec){
+      if(sec.getBoundingClientRect().top <= 140){ cur = sec.id; }
+    });
+    links.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + cur);
+    });
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 搜索与分类筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#noteGrid .article-card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = (card.getAttribute('data-title') || '') + ' ' + card.textContent.toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okQ = !q || text.indexOf(q) !== -1;
+      var show = okCat && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        n = Math.max(0, n - 1);
+        btn.classList.remove('liked');
+        btn.innerHTML = '♡ <span class="num">' + n + '</span>';
+      } else {
+        n = n + 1;
+        btn.classList.add('liked');
+        btn.innerHTML = '♥ <span class="num">' + n + '</span>';
+      }
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); })
+        .catch(function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:document.title, text:'全校的精盆 · 校园器物文化观察', url:window.location.href})
+        .then(function(){ showToast('已唤起分享面板'); })
+        .catch(function(){ showToast('你可以复制本页链接分享给同学'); });
+    } else {
+      showToast('你可以复制本页链接分享给同学');
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  var lastFocus = null;
+  function openModal(){
+    lastFocus = document.activeElement;
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+    var first = document.getElementById('fTitle');
+    if(first) first.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden','true');
+    document.body.style.overflow = '';
+    if(lastFocus) lastFocus.focus();
+  }
+  document.getElementById('submitBtn').addEventListener('click', openModal);
+  document.querySelectorAll('[data-open-submit]').forEach(function(a){
+    a.addEventListener('click', function(e){ e.preventDefault(); openModal(); });
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var t = document.getElementById('fTitle').value.trim();
+    var b = document.getElementById('fBody').value.trim();
+    if(!t || !b){
+      showToast('请填写标题和内容后再提交');
+      return;
+    }
+    closeModal();
+    showToast('投稿已收到，感谢你的记录');
+    e.target.reset();
+  });
+
+  /* 订阅 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var msg = document.getElementById('subMsg');
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!email){
+      msg.textContent = '请先填写邮箱地址。';
+      return;
+    }
+    if(!re.test(email)){
+      msg.textContent = '邮箱格式似乎不正确，请检查后重试。';
+      return;
+    }
+    msg.textContent = '订阅成功，确认邮件已发送至 ' + email + '。';
+    document.getElementById('subEmail').value = '';
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
