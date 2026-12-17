@@ -1,0 +1,966 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>体育生吃鸡吧_校园电竞陪练与开黑社群_高校游戏文化</title>
+<meta name="description" content="体育生吃鸡吧是面向高校体育生与游戏爱好者的电竞开黑社区，提供陪练约战、战术复盘、校园赛事与装备清单，欢迎热爱竞技的你加入。">
+<meta name="keywords" content="体育生吃鸡吧,校园电竞陪练,高校游戏社群,战术复盘,竞技开黑">
+<link rel="canonical" href="https://www.tiyushengchijiba.example/">
+<meta property="og:title" content="体育生吃鸡吧_校园电竞陪练与开黑社群_高校游戏文化">
+<meta property="og:description" content="体育生吃鸡吧是面向高校体育生与游戏爱好者的电竞开黑社区，提供陪练约战、战术复盘、校园赛事与装备清单。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "体育生吃鸡吧",
+  "url": "https://www.tiyushengchijiba.example/",
+  "description": "面向高校体育生与游戏爱好者的电竞开黑社区，提供陪练约战、战术复盘与校园赛事。",
+  "foundingDate": "2019-09",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN"
+  },
+  "sameAs": [
+    "https://www.tiyushengchijiba.example/forum",
+    "https://www.tiyushengchijiba.example/events"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "体育生吃鸡吧",
+  "url": "https://www.tiyushengchijiba.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.tiyushengchijiba.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#124a5e;
+  --brand-soft:#e3f1f6;
+  --accent:#e8743b;
+  --accent-soft:#fdece3;
+  --ink:#17262c;
+  --ink-2:#3d5560;
+  --line:#d7e3e8;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,74,94,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;outline-offset:3px;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,250,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none;color:var(--brand-deep);}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--brand));
+  flex:none;
+}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--card);border:1px solid var(--line);
+  color:var(--ink);border-radius:10px;padding:.4rem .7rem;
+  font-size:1rem;cursor:pointer;
+}
+.nav{
+  display:flex;gap:.15rem;margin-left:auto;flex-wrap:wrap;
+}
+.nav a{
+  padding:.42rem .78rem;border-radius:999px;font-size:.94rem;
+  color:var(--ink-2);white-space:nowrap;transition:.2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,var(--brand-deep) 0%,var(--brand) 58%,#2e93a8 100%);
+  color:#fff;padding:4.4rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(232,116,59,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#ffd8a8;}
+.hero p.lead{font-size:1.05rem;color:#e6f4f8;margin:0 0 1.6rem;max-width:34rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.72rem 1.5rem;
+  font-weight:700;font-size:.96rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,116,59,.35);}
+.btn-primary:hover{background:#d5632c;color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.26);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:var(--radius);padding:1.3rem 1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;margin:0 0 .7rem;color:#fff;}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;}
+.hero-stats div{background:rgba(255,255,255,.14);border-radius:10px;padding:.7rem .8rem;}
+.hero-stats b{display:block;font-size:1.45rem;color:#ffd8a8;line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:#dceef4;}
+
+/* ---------- general section ---------- */
+section{padding:3.4rem 0;}
+.section-head{margin-bottom:1.9rem;}
+.section-head p.eyebrow{
+  margin:0 0 .35rem;font-size:.82rem;letter-spacing:2px;
+  color:var(--brand);text-transform:uppercase;font-weight:700;
+}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .6rem;line-height:1.35;
+}
+.section-head p{margin:0;color:var(--ink-2);max-width:52rem;}
+.alt-bg{background:#eef5f8;}
+
+/* ---------- cards grid ---------- */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.4rem;box-shadow:0 2px 10px rgba(18,74,94,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#a9cfdd;
+}
+.card h3{font-size:1.1rem;margin:.2rem 0 .55rem;line-height:1.45;}
+.card p{margin:0 0 .8rem;color:var(--ink-2);font-size:.94rem;}
+.card .tag-row{margin-top:auto;display:flex;flex-wrap:wrap;gap:.4rem;}
+.tag{
+  font-size:.76rem;padding:.2rem .62rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:600;
+}
+.tag.orange{background:var(--accent-soft);color:#a8491f;}
+.card-icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:1.05rem;
+  margin-bottom:.5rem;
+}
+
+/* ---------- filter bar ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{position:relative;flex:1 1 260px;min-width:220px;}
+.search-box input{
+  width:100%;padding:.62rem .9rem .62rem 2.3rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;font-family:inherit;
+  color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,139,.16);}
+.search-box::before{
+  content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  font-size:.88rem;opacity:.65;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;cursor:pointer;color:var(--ink-2);
+  font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-hint{font-size:.85rem;color:var(--ink-2);margin:0 0 1rem;}
+
+/* ---------- event list ---------- */
+.event-list{display:grid;gap:1rem;}
+.event{
+  display:grid;grid-template-columns:88px 1fr auto;gap:1.2rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.3rem;transition:.2s;
+}
+.event:hover{border-color:#a9cfdd;box-shadow:var(--shadow);transform:translateY(-2px);}
+.event-date{
+  text-align:center;background:var(--brand-soft);border-radius:10px;padding:.55rem .3rem;
+  color:var(--brand-deep);
+}
+.event-date b{display:block;font-size:1.4rem;line-height:1.1;}
+.event-date span{font-size:.78rem;}
+.event h3{margin:0 0 .25rem;font-size:1.06rem;}
+.event p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.event .meta{font-size:.8rem;color:var(--brand);font-weight:600;}
+
+/* ---------- article / insights ---------- */
+.article-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem;align-items:start;}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;margin-bottom:1.2rem;
+}
+.post h3{font-size:1.14rem;margin:0 0 .5rem;}
+.post .byline{font-size:.82rem;color:var(--ink-2);margin-bottom:.7rem;}
+.post p{margin:0 0 .8rem;font-size:.95rem;color:var(--ink-2);}
+.post-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:.6rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .82rem;font-size:.84rem;cursor:pointer;color:var(--ink-2);
+  font-family:inherit;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);}
+.act.liked{background:var(--accent-soft);border-color:#f0b795;color:#b04d1f;}
+.act.faved{background:var(--brand-soft);border-color:#9fccdb;color:var(--brand-deep);}
+.act.done{background:#e6f4ea;border-color:#9ad3ab;color:#256b3f;}
+
+.side-panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;
+}
+.side-panel h3{margin-top:0;font-size:1.05rem;}
+.side-panel ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.92rem;}
+.side-panel li{margin-bottom:.55rem;}
+
+/* ---------- faq ---------- */
+.faq{max-width:820px;margin:0 auto;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700;transition:.2s;}
+.faq-item.open .faq-q::after{content:"－";}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.2rem;color:var(--ink-2);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem;}
+
+/* ---------- join / CTA ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  border-radius:20px;color:#fff;padding:2.6rem 2rem;text-align:center;
+  margin:3rem 0 0;
+}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.6vw,1.9rem);}
+.cta-band p{margin:0 auto 1.5rem;max-width:44rem;color:#dceef4;}
+.cta-band .btn-primary{background:#ffd8a8;color:#8a3c12;}
+.cta-band .btn-primary:hover{background:#ffca8a;color:#70300c;}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:#12303c;color:#b9d3dd;padding:2.8rem 0 1.6rem;margin-top:3rem;
+  font-size:.9rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.footer-grid h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.footer-grid ul{list-style:none;margin:0;padding:0;}
+.footer-grid li{margin-bottom:.45rem;}
+.footer-grid a{color:#b9d3dd;}
+.footer-grid a:hover{color:#ffd8a8;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  color:#8fb0bc;font-size:.84rem;
+}
+
+/* ---------- toast & modal & top ---------- */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.62rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,48,60,.55);z-index:150;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;padding:1.6rem 1.7rem;width:min(460px,94vw);
+  box-shadow:0 20px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-top:0;}
+.modal p{color:var(--ink-2);font-size:.94rem;}
+.modal label{display:block;font-size:.86rem;margin:.7rem 0 .3rem;color:var(--ink-2);}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.94rem;color:var(--ink);background:#fbfdfe;
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,139,.15);}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem;}
+.btn-sm{padding:.5rem 1.1rem;font-size:.9rem;}
+.btn-line{background:#fff;border:1px solid var(--line);color:var(--ink-2);}
+.btn-line:hover{border-color:var(--brand);color:var(--brand-deep);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:90;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 6px 18px rgba(18,74,94,.3);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-deep);}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .article-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem .8rem;gap:.2rem;
+    box-shadow:0 12px 26px rgba(18,74,94,.12);
+  }
+  .nav.open{display:flex;}
+  .nav a{border-radius:8px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero{padding:2.8rem 0 2.4rem;}
+  section{padding:2.4rem 0;}
+  .event{grid-template-columns:64px 1fr;gap:.9rem;}
+  .event .meta{grid-column:1/-1;}
+  .cta-band{padding:2rem 1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr;}
+  body{font-size:.96rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>体育生吃鸡吧</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#feature">社群特色</a>
+      <a href="#companion">陪练约战</a>
+      <a href="#events">校园赛事</a>
+      <a href="#insights">战术复盘</a>
+      <a href="#gear">装备清单</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>体育生吃鸡吧：把赛场节奏带进<em>每一局开黑</em></h1>
+        <p class="lead">我们是高校体育生与竞技游戏爱好者共同搭建的开黑社区。在这里，体能训练的自律、赛场上的临场判断，与团队射击游戏的战术执行彼此打通——约战、陪练、复盘、装备清单，一站配齐。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#companion">寻找开黑队友</a>
+          <a class="btn btn-ghost" href="#insights">阅读战术复盘</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>社区运行数据（截至 2026 年 12 月）</h2>
+        <div class="hero-stats">
+          <div><b>18,600+</b><span>注册成员</span></div>
+          <div><b>320 场</b><span>年度线下赛事</span></div>
+          <div><b>96%</b><span>组队成功率</span></div>
+          <div><b>14 城</b><span>高校联动站点</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FEATURE -->
+  <section id="feature">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Why Us</p>
+        <h2>体育生吃鸡吧在做什么</h2>
+        <p>很多玩家抱怨“开黑找不到靠谱队友”，也有很多体育生发现“训练之外缺少同频的社交出口”。体育生吃鸡吧把这两件事接在一起：用可验证的水平标签、稳定的约战机制和可复用的复盘方法，让每一局组队都有明确的收获。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">信</div>
+          <h3>实名认证与水平标签</h3>
+          <p>成员须绑定校园邮箱并通过基础认证，系统记录常用地图、擅长位置与近三十局表现，形成可查看的水平标签。你不需要凭感觉猜队友，看一眼标签就知道这局的分工是否互补。</p>
+          <div class="tag-row"><span class="tag">校园认证</span><span class="tag orange">水平标签</span></div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">约</div>
+          <h3>固定时段约战机制</h3>
+          <p>每天 19:30 与 21:30 开放两个约战档期，按段位与语音习惯自动分组。到点即开，避免长时间等待。体育生吃鸡吧鼓励“先约战术、再进房间”，把赛前沟通压缩到三分钟内完成。</p>
+          <div class="tag-row"><span class="tag">定时开黑</span><span class="tag orange">自动分词</span></div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">复</div>
+          <h3>结构化战术复盘</h3>
+          <p>每场焦点对局都会生成一份复盘卡片：跳点选择、转移动线、交火资源消耗、圈内决策四个维度打分，并给出下一场可直接执行的建议。复盘不是挑刺，而是让团队节奏稳定下来。</p>
+          <div class="tag-row"><span class="tag">战术复盘</span><span class="tag orange">决策打分</span></div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">赛</div>
+          <h3>校园联赛与杯赛</h3>
+          <p>每年春秋两季举办校园杯，采用积分赛加淘汰赛的混合赛制，线上预选、线下决赛。校队之间以学院或社团为单位组队，赛程与结果全部公开可查，方便新生快速找到自己的位置。</p>
+          <div class="tag-row"><span class="tag">校园赛事</span><span class="tag orange">公开赛程</span></div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">练</div>
+          <h3>体能风格融合训练</h3>
+          <p>体育生吃鸡吧每月推出一组“反应与协同”训练菜单，把敏捷梯、间歇跑与游戏内听声辨位、快速切枪练习搭配安排。训练强度按个人体能档位调整，避免过度疲劳影响正式比赛发挥。</p>
+          <div class="tag-row"><span class="tag">协同训练</span><span class="tag orange">强度分档</span></div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">护</div>
+          <h3>健康与作息提醒</h3>
+          <p>连续对局超过两小时会触发提醒，建议起身活动、补充水分。我们反对通宵上分，也反对以喊麦、辱骂换取情绪宣泄。一个能长期参与的社区，靠的是稳定作息与彼此尊重。</p>
+          <div class="tag-row"><span class="tag">健康提醒</span><span class="tag orange">文明交流</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPANION -->
+  <section id="companion" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Companion</p>
+        <h2>校园电竞陪练与约战列表</h2>
+        <p>下列是本周开放报名的陪练与约战项目，可按关键词搜索，或点击标签筛选。每一栏都标注了人数、时长与目标，报名前请先确认自己的时间是否吻合。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索陪练项目、地图或战术关键词…" aria-label="搜索陪练项目">
+        </div>
+        <div class="chips" id="filterChips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="陪练">陪练</button>
+          <button class="chip" data-filter="约战">约战</button>
+          <button class="chip" data-filter="战术">战术</button>
+          <button class="chip" data-filter="训练">训练</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint">共 6 个项目，点击标签可筛选。</p>
+
+      <div class="grid grid-3" id="companionGrid">
+        <article class="card" data-tags="陪练 战术">
+          <h3>四人小队配合陪练</h3>
+          <p>面向刚组建的四人队，重点打磨集火目标与掩护顺序。每场 90 分钟，先 15 分钟讲清分工，再进入两局实战，最后用复盘卡片收尾。适合段位相近、时间固定的固定队。</p>
+          <div class="tag-row"><span class="tag">陪练</span><span class="tag">战术</span><span class="tag orange">90 分钟</span></div>
+        </article>
+        <article class="card" data-tags="约战 战术">
+          <h3>晚间 21:30 自由约战</h3>
+          <p>不设固定战术要求，按水平标签自动分词，四排或双排均可。开黑主播会随机进入房间做节奏提醒，帮助队伍在紧张时保持信息同步。适合想轻松上一晚的成员。</p>
+          <div class="tag-row"><span class="tag">约战</span><span class="tag">战术</span><span class="tag orange">每晚开放</span></div>
+        </article>
+        <article class="card" data-tags="训练 陪练">
+          <h3>听声辨位与反应训练</h3>
+          <p>用短时高频的听觉判断练习提升对脚步、换弹与投掷物的识别速度。每节课 45 分钟，包含三组测试与一次成绩对比。体育生吃鸡吧建议把它安排在正式对局之前。</p>
+          <div class="tag-row"><span class="tag">训练</span><span class="tag">陪练</span><span class="tag orange">45 分钟</span></div>
+        </article>
+        <article class="card" data-tags="约战">
+          <h3>跨校双排搭档匹配</h3>
+          <p>与外地高校成员临时组双排，系统会按照语音清晰度、沟通频率与胜率区间做配对。搭档之间先完成一局观战式热身，确认风格后再进入排位。</p>
+          <div class="tag-row"><span class="tag">约战</span><span class="tag orange">跨校</span></div>
+        </article>
+        <article class="card" data-tags="陪练 战术">
+          <h3>决赛圈决策专项陪练</h3>
+          <p>只练最后二十人的处理：掩体选择、载具站位、投掷物保留量。教练会逐帧回看你的移动路线，指出两个最影响结果的决策点，并在下一局复测。</p>
+          <div class="tag-row"><span class="tag">陪练</span><span class="tag">战术</span><span class="tag orange">专项</span></div>
+        </article>
+        <article class="card" data-tags="训练">
+          <h3>体能搭配反应间歇课</h3>
+          <p>把间歇跑与游戏内反应测试交错安排，每轮之间休息 90 秒。运动科学研究提示，适度有氧后的注意力保持度更稳定，这也是体育生吃鸡吧推崇的“练玩同频”思路。</p>
+          <div class="tag-row"><span class="tag">训练</span><span class="tag orange">每周三</span></div>
+        </article>
+      </div>
+      <p class="result-hint" id="emptyHint" hidden>没有找到匹配的项目，试试更换关键词或清空筛选。</p>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section id="events">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Events</p>
+        <h2>近期校园赛事与社区动态</h2>
+        <p>体育生吃鸡吧的赛事节奏与学期同步：秋季学期主打学院杯，冬季学期安排跨校邀请赛。以下为 2026 年 12 月的公开日程，报名入口在每场说明中。</p>
+      </div>
+      <div class="event-list">
+        <div class="event">
+          <div class="event-date"><b>12</b><span>月 06 日</span></div>
+          <div>
+            <h3>冬季学院杯线上预选赛</h3>
+            <p>三十二支学院队伍分组积分，前十六名进入线下决赛周。赛制采用双败淘汰，每队可报五名主力与一名替补。</p>
+          </div>
+          <div class="meta">线上 · 22:00 截止报名</div>
+        </div>
+        <div class="event">
+          <div class="event-date"><b>12</b><span>月 13 日</span></div>
+          <div>
+            <h3>体育生联合训练营：反应与协同</h3>
+            <p>半天制训练营，上午体能模块，下午联机协同模块，由田径队与电竞社共同带课，限 60 人。</p>
+          </div>
+          <div class="meta">线下 · 免费名额</div>
+        </div>
+        <div class="event">
+          <div class="event-date"><b>12</b><span>月 20 日</span></div>
+          <div>
+            <h3>战术复盘公开课第 41 期</h3>
+            <p>围绕“中期转移动线”展开，现场拆解四场典型对局，观众可提交自己的录像参与点评。</p>
+          </div>
+          <div class="meta">线上直播 · 提前预约</div>
+        </div>
+        <div class="event">
+          <div class="event-date"><b>12</b><span>月 27 日</span></div>
+          <div>
+            <h3>跨校邀请赛决赛日</h3>
+            <p>八强队伍线下齐聚，设表演赛与观众互动环节，现场同步开放装备体验区与赛后交流会。</p>
+          </div>
+          <div class="meta">线下决赛 · 观众预约开放</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section id="insights" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Insights</p>
+        <h2>战术复盘与社区专栏</h2>
+        <p>这些文章由社区里的队长、教练与资深成员撰写，记录真实的对局过程与训练心得。你可以点赞、收藏，也可以复制链接分享给固定队的队友。</p>
+      </div>
+      <div class="article-grid">
+        <div>
+          <article class="post">
+            <h3>为什么体育生队伍在中期转移上更有优势</h3>
+            <p class="byline">作者：周北 · 社区战术组 · 2026 年 12 月 1 日</p>
+            <p>长期体能训练带来的不只是肺活量，还有对节奏的敏感度。体育生吃鸡吧观察到，进入中期后，许多队伍会出现“犹豫性停顿”——跳点确认完成、却又不敢推进。体育生队伍的常见做法是把转移拆成两段，第一段由体能更好的队员先站位，第二段再靠声音信息补齐。</p>
+            <p>这种处理方式的关键在于“先到者不交火”。先到的队员只负责提供视野与信息，不随意开第一枪，等队友进入位再形成夹击。把这条规则写进队伍手册，连续五局以上的中期失误率通常能明显下降。</p>
+            <div class="post-actions">
+              <button class="act js-like" data-count="128">👍 点赞 <span class="num">128</span></button>
+              <button class="act js-fav">🔖 收藏</button>
+              <button class="act js-copy">🔗 复制链接</button>
+              <button class="act js-share">📤 分享</button>
+            </div>
+          </article>
+
+          <article class="post">
+            <h3>语音沟通的三句话原则</h3>
+            <p class="byline">作者：林澈 · 陪练组 · 2026 年 11 月 24 日</p>
+            <p>很多队伍输掉一局并不是因为枪法，而是因为语音里同时有四个人说话。体育生吃鸡吧在陪练中推行“三句话原则”：报点一句话，说明意图一句话，确认执行一句话。超出这三句的信息留到安全时段再说。</p>
+            <p>三句话原则的额外好处是留出了听觉空间。脚步声、换弹声、投掷物拉环声，这些信息只有安静时才能捕捉到。队员之间约定好沟通格式，比你多练十个瞄准靶子更能提升胜率。</p>
+            <div class="post-actions">
+              <button class="act js-like" data-count="96">👍 点赞 <span class="num">96</span></button>
+              <button class="act js-fav">🔖 收藏</button>
+              <button class="act js-copy">🔗 复制链接</button>
+              <button class="act js-share">📤 分享</button>
+            </div>
+          </article>
+
+          <article class="post">
+            <h3>训练之前，先回答三个自我确认问题</h3>
+            <p class="byline">作者：苏念 · 健康顾问 · 2026 年 11 月 17 日</p>
+            <p>不少成员会在高强度体能课之后接着排位，结果第二局开始判断力明显下滑。我们建议在开始前问自己三个问题：今天的疲劳程度是几分？今晚的作息安排是否允许？准备练习的目标是反应还是协同？</p>
+            <p>体育生吃鸡吧并不鼓励“今天不练就落后”的心态。维持稳定出勤，比某一天强行加练更有意义。把三个问题写在开黑记录里，一周之后回看，你会发现状态与结果之间的关系非常清晰。</p>
+            <div class="post-actions">
+              <button class="act js-like" data-count="74">👍 点赞 <span class="num">74</span></button>
+              <button class="act js-fav">🔖 收藏</button>
+              <button class="act js-copy">🔗 复制链接</button>
+              <button class="act js-share">📤 分享</button>
+            </div>
+          </article>
+        </div>
+
+        <aside class="side-panel">
+          <h3>社区规则摘要</h3>
+          <ul>
+            <li>实名认证与校园邮箱绑定，一人一号。</li>
+            <li>语音沟通不使用侮辱性称呼，不针对性别、地域。</li>
+            <li>约战开始后无故缺席累计三次，暂停报名一周。</li>
+            <li>复盘以对局事实为依据，不评价个人外形与私事。</li>
+            <li>连续对局超过两小时，系统自动弹出休息提醒。</li>
+            <li>赛事报名信息由主办成员统一审核，结果公示三天。</li>
+          </ul>
+          <h3>本周热门标签</h3>
+          <div class="tag-row">
+            <span class="tag">中期转移</span>
+            <span class="tag orange">决赛圈</span>
+            <span class="tag">听声辨位</span>
+            <span class="tag orange">校园联赛</span>
+            <span class="tag">双排默契</span>
+          </div>
+          <h3>投稿通道</h3>
+          <p style="font-size:.92rem;color:var(--ink-2);margin-bottom:.8rem;">欢迎分享你的战术发现、训练记录或赛事见闻，通过审核后将署名发布在社区专栏。</p>
+          <button class="btn btn-primary btn-sm" id="openSubmit">我要投稿</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- GEAR -->
+  <section id="gear">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Gear</p>
+        <h2>装备清单与训练小工具</h2>
+        <p>以下是社区成员长期使用后保留下来的实用装备，覆盖听觉、操作与体感三个方向。挑选装备的原则很简单：先解决影响判断的问题，再考虑提升上限的部分。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <h3>低延迟无线耳机</h3>
+          <p>无线并不等于牺牲听感。选择支持低延迟模式的耳机，能明显改善脚步与换弹声的时序判断，适合频繁移动的玩家。</p>
+          <div class="tag-row"><span class="tag">听觉</span></div>
+        </article>
+        <article class="card">
+          <h3>轻量鼠标与滑垫</h3>
+          <p>手部负担的影响常常被忽略。轻量鼠标配合中低摩擦滑垫，能在长时间对局中维持稳定的微调精度，减少手腕疲劳。</p>
+          <div class="tag-row"><span class="tag">操作</span></div>
+        </article>
+        <article class="card">
+          <h3>训练用敏捷梯</h3>
+          <p>体育生吃鸡吧推荐把敏捷梯放在宿舍走廊或操场角落，每次十分钟。短距离脚步训练对反应速度和下肢协调都有帮助。</p>
+          <div class="tag-row"><span class="tag">体能</span></div>
+        </article>
+        <article class="card">
+          <h3>姿势支撑腰靠</h3>
+          <p>久坐训练之后，腰背疲劳会直接影响注意力的持续度。合适的腰靠帮助维持坐姿，是长期参与对局的基础配置。</p>
+          <div class="tag-row"><span class="tag">体感</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>常见问题</h2>
+        <p>第一次接触体育生吃鸡吧的成员常有以下疑问，点击问题查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">加入社区需要什么条件？</button>
+          <div class="faq-a"><p>需要提供校园邮箱完成实名认证，并填写常用地图与擅长位置。我们不设段位门槛，但要求成员遵守社区规则，尤其是语音沟通礼貌与准时参加约战。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">非体育专业学生可以参加吗？</button>
+          <div class="faq-a"><p>可以。体育生吃鸡吧只是强调“把体能自律与竞技思维结合”的社区文化，任何热爱竞技游戏、愿意配合团队节奏的同学都欢迎参与，训练强度可按个人情况选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">陪练项目如何收费？</button>
+          <div class="faq-a"><p>社区内常规约战与公开复盘课不收费。专项陪练由成员自发组织，按项目说明标注时长与费用，通常以双方约定的方式结算，平台不介入私下交易。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">遇到不文明行为如何反馈？</button>
+          <div class="faq-a"><p>可随时联系社区管理处，说明对局时间与涉事成员昵称。我们会调取对话记录核实，视情节给出提醒、暂停报名或移出社区的处理，并在必要时公开处理结果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">赛事成绩会公开吗？</button>
+          <div class="faq-a"><p>会。每届赛事的对阵、赛程与结果都在社区公告中公示，成绩数据可用于后续比赛的分组参考，也让新成员更快了解各学院队伍的风格。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>下一局，和懂节奏的人一起打</h2>
+        <p>无论你是校队主力、刚入门的新生，还是练完体能想放松一下的跑者，体育生吃鸡吧都为你保留了一个位置。先来看看本周的约战列表，再决定要不要留下来。</p>
+        <a class="btn btn-primary" href="#companion">查看约战列表</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>体育生吃鸡吧</h4>
+        <p style="margin:0 0 .8rem;">高校体育生与竞技游戏爱好者的开黑社区，提供陪练约战、战术复盘、校园赛事与装备清单。</p>
+        <p style="margin:0;color:#8fb0bc;">更新时间：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#feature">社群特色</a></li>
+          <li><a href="#companion">陪练约战</a></li>
+          <li><a href="#events">校园赛事</a></li>
+          <li><a href="#insights">战术复盘</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区服务</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#gear">装备清单</a></li>
+          <li><a href="#insights">投稿通道</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#companion">报名约战</a></li>
+          <li><a href="#events">赛事日历</a></li>
+          <li><a href="#insights">社区规则</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 体育生吃鸡吧 · 校园电竞陪练与开黑社群</span>
+      <span>文明开黑 · 健康作息 · 团队优先</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿到社区专栏</h3>
+    <p>填写标题与内容摘要，审核通过后会署名发布。</p>
+    <label for="subTitle">文章标题</label>
+    <input id="subTitle" type="text" placeholder="例如：中期转移的两段式写法">
+    <label for="subBody">内容摘要</label>
+    <textarea id="subBody" rows="4" placeholder="简单描述你的战术发现或训练记录…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-line btn-sm" id="closeSubmit">取消</button>
+      <button class="btn btn-primary btn-sm" id="sendSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('#filterChips .chip');
+  var cards = document.querySelectorAll('#companionGrid .card');
+  var hint = document.getElementById('resultHint');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = card.textContent.toLowerCase();
+      var matchTag = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var matchQ = q === '' || text.indexOf(q) > -1;
+      var show = matchTag && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    hint.textContent = '共 ' + visible + ' 个项目匹配当前条件。';
+    emptyHint.hidden = visible !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'),10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.js-fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.innerHTML = faved ? '🔖 已收藏' : '🔖 收藏';
+      showToast(faved ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.js-copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href.split('#')[0];
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          btn.classList.add('done');
+          btn.innerHTML = '✅ 链接已复制';
+          showToast('文章链接已复制到剪贴板');
+          setTimeout(function(){ btn.classList.remove('done'); btn.innerHTML = '🔗 复制链接'; }, 2200);
+        }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* 分享 */
+  document.querySelectorAll('.js-share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href.split('#')[0];
+      if(navigator.share){
+        navigator.share({title:'体育生吃鸡吧 · 战术复盘', text:'分享一篇社区战术复盘文章', url:url}).catch(function(){});
+      } else {
+        showToast('已将分享提示复制，请发送给队友');
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(url).catch(function(){});
+        }
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  var openBtn = document.getElementById('openSubmit');
+  var closeBtn = document.getElementById('closeSubmit');
+  var sendBtn = document.getElementById('sendSubmit');
+  openBtn.addEventListener('click', function(){
+    modal.classList.add('show');
+    document.getElementById('subTitle').focus();
+  });
+  closeBtn.addEventListener('click', function(){ modal.classList.remove('show'); });
+  sendBtn.addEventListener('click', function(){
+    var t = document.getElementById('subTitle').value.trim();
+    if(!t){
+      showToast('请先填写文章标题');
+      return;
+    }
+    modal.classList.remove('show');
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subBody').value = '';
+    showToast('投稿已提交，审核结果将在三个工作日内通知');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前锚点高亮 */
+  var navLinks = document.querySelectorAll('#mainNav a');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      a.classList.toggle('active', href === current);
+    });
+  });
+})();
+</script>
+</body>
+        </html>
